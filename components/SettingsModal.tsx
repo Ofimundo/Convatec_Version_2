@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { X, Folder, Save, RotateCcw, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
-import { SystemPaths } from '@/app/api/settings/route';
+import { SystemPaths } from '@/lib/systemPaths';
 
 interface SettingsModalProps {
   isOpen: boolean;
@@ -35,6 +35,12 @@ export function SettingsModal({ isOpen, onClose }: SettingsModalProps) {
       const data = await res.json();
       if (data.success && data.paths) {
         setPaths(data.paths);
+        if (Array.isArray(data.warnings) && data.warnings.length > 0) {
+          setMessage({
+            type: 'error',
+            text: `Rutas cargadas, pero no se pudieron crear algunas carpetas: ${data.warnings.join('; ')}`,
+          });
+        }
       }
     } catch (err) {
       console.error('Error fetching paths:', err);
@@ -54,7 +60,14 @@ export function SettingsModal({ isOpen, onClose }: SettingsModalProps) {
       const data = await res.json();
       if (data.success && data.paths) {
         setPaths(data.paths);
-        setMessage({ type: 'success', text: 'Valores restablecidos a las rutas automáticas de esta PC.' });
+        if (Array.isArray(data.warnings) && data.warnings.length > 0) {
+          setMessage({
+            type: 'error',
+            text: `Rutas restablecidas, pero falló la creación de carpetas: ${data.warnings.join('; ')}`,
+          });
+        } else {
+          setMessage({ type: 'success', text: 'Valores restablecidos a las rutas automáticas de esta PC.' });
+        }
       }
     } catch (err) {
       console.error('Error restableciendo rutas:', err);

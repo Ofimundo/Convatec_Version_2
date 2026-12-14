@@ -1,17 +1,7 @@
 import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
-import os from 'os';
-
-function expandEnv(str: string): string {
-  if (!str) return '';
-  return str.replace(/%([^%]+)%/g, (_, n) => process.env[n] || _);
-}
-
-function getBaseConvatecDir(): string {
-  const homeDir = process.env.USERPROFILE || process.env.HOME || os.homedir();
-  return path.join(homeDir, 'Desktop', 'Convatec');
-}
+import { initializeSystemPaths } from '@/lib/systemPaths';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -42,21 +32,11 @@ function getPendingDocsCount(): number {
   let count = 0;
   try {
     const checkedPaths = new Set<string>();
-    const convatecDir = getBaseConvatecDir();
+    const { paths } = initializeSystemPaths();
     const defaultPaths = [
-      path.join(convatecDir, 'Pendientes'),
-      path.join(process.cwd(), 'doc_pendientes')
+      paths.rutaPendientes,
+      path.join(process.cwd(), 'doc_pendientes'),
     ];
-
-    const configPath = path.join(process.cwd(), 'config_rutas.json');
-    if (fs.existsSync(configPath)) {
-      try {
-        const cfg = JSON.parse(fs.readFileSync(configPath, 'utf-8'));
-        if (cfg.rutaPendientes) {
-          defaultPaths.unshift(expandEnv(cfg.rutaPendientes));
-        }
-      } catch (e) {}
-    }
 
     for (const p of defaultPaths) {
       const norm = path.normalize(p).toLowerCase();
@@ -102,22 +82,13 @@ function getPrefixByDocType(docType: string): string {
 
 export async function GET() {
   try {
-    const configPath = path.join(process.cwd(), 'config_rutas.json');
-    const convatecDir = getBaseConvatecDir();
-    let rutaDocumentosComidor = path.join(convatecDir, 'DocumentosComidor');
-    let rutaSubirComidor = path.join(convatecDir, 'SubirComidor');
-    let rutaPendientes = path.join(convatecDir, 'Pendientes');
-    let rutaProcesados = path.join(convatecDir, 'Procesados');
-
-    if (fs.existsSync(configPath)) {
-      try {
-        const cfg = JSON.parse(fs.readFileSync(configPath, 'utf-8'));
-        if (cfg.rutaDocumentosComidor) rutaDocumentosComidor = expandEnv(cfg.rutaDocumentosComidor);
-        if (cfg.rutaSubirComidor) rutaSubirComidor = expandEnv(cfg.rutaSubirComidor);
-        if (cfg.rutaPendientes) rutaPendientes = expandEnv(cfg.rutaPendientes);
-        if (cfg.rutaProcesados) rutaProcesados = expandEnv(cfg.rutaProcesados);
-      } catch (e) {}
-    }
+    const { paths } = initializeSystemPaths();
+    const {
+      rutaDocumentosComidor,
+      rutaSubirComidor,
+      rutaPendientes,
+      rutaProcesados,
+    } = paths;
 
     const jsonsDir = path.join(process.cwd(), 'jsons');
     const documents: ProcessedDocument[] = [];

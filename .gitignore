@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build & cache
+.next/
+out/
+tsconfig.tsbuildinfo
+
+# Environment & secrets
+.env
+.env*.local
+
+# Runtime state & logs
+log/
+Convatec/
+proceso.txt
+service_status.json
+ultima_ejecucion.txt
+deleted_docs.json

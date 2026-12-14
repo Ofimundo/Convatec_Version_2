@@ -897,3 +897,295 @@ ELECTRONICA_61.606.001-5_14107.xml
 2026-09-24 11:45:21 - main - Horario: 24 horas al día, 7 días a la semana
 2026-09-24 11:45:21 - main - Intervalo: cada 5 minutos
 2026-09-24 11:45:21 - main - Timeout automático: 30 minutos
+2026-09-28 13:49:00 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 13:49:00 - main - Horario: 24 horas al día, 7 días a la semana
+2026-09-28 13:49:00 - main - Intervalo: cada 5 minutos
+2026-09-28 13:49:00 - main - Timeout automático: 30 minutos
+2026-09-28 13:49:26 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 13:49:26 - main - Ejecución única activada (--once)
+2026-09-28 13:49:26 - ejecutor - Proceso activo, esperando...
+2026-09-28 13:49:56 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 13:49:56 - main - Ejecución única activada (--once)
+2026-09-28 13:49:56 - ejecutor - Proceso activo, esperando...
+2026-09-28 13:53:56 - main - Programa detenido por el usuario
+2026-09-28 13:53:56 - main - ========== PROGRAMA DETENIDO ==========
+2026-09-28 13:54:59 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 13:54:59 - main - Horario: 24 horas al día, 7 días a la semana
+2026-09-28 13:54:59 - main - Intervalo: cada 5 minutos
+2026-09-28 13:54:59 - main - Timeout automático: 30 minutos
+2026-09-28 13:55:09 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 13:55:09 - main - Ejecución única activada (--once)
+2026-09-28 13:55:09 - ejecutor - Proceso activo, esperando...
+2026-09-28 13:55:47 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 13:55:47 - main - Ejecución única activada (--once)
+2026-09-28 13:55:47 - ejecutor - Proceso activo, esperando...
+2026-09-28 13:58:21 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 13:58:21 - main - Ejecución única activada (--once)
+2026-09-28 13:58:21 - ejecutor - Proceso activo, esperando...
+2026-09-28 13:58:39 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 13:58:39 - main - Ejecución única activada (--once)
+2026-09-28 13:58:39 - ejecutor - Proceso activo, esperando...
+2026-09-28 13:59:59 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 13:59:59 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 14:00:01 - analisis_ocr - Error: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+2026-09-28 14:00:02 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_283_test.pdf
+2026-09-28 14:00:02 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 14:00:02 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 14:00:02 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 14:00:02 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 14:14:12 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 14:14:12 - main - Ejecución única activada (--once)
+2026-09-28 14:14:12 - ejecutor - Proceso activo, esperando...
+2026-09-28 14:15:03 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 14:15:03 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 14:15:05 - analisis_ocr - Error: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+2026-09-28 14:15:07 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_283_test.pdf
+2026-09-28 14:15:07 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 14:15:07 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 14:15:07 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 14:15:07 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 14:40:25 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 14:40:25 - main - Ejecución única activada (--once)
+2026-09-28 14:40:25 - ejecutor - Proceso activo, esperando...
+2026-09-28 14:40:37 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 14:40:37 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 14:40:38 - analisis_ocr - Error: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+2026-09-28 14:40:40 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_283_test.pdf
+2026-09-28 14:40:40 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 14:40:40 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 14:40:40 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 14:40:40 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 14:52:55 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 14:52:55 - main - Horario: 24 horas al día, 7 días a la semana
+2026-09-28 14:52:55 - main - Intervalo: cada 5 minutos
+2026-09-28 14:52:55 - main - Timeout automático: 30 minutos
+2026-09-28 14:55:15 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 14:55:15 - main - Ejecución única activada (--once)
+2026-09-28 14:55:15 - ejecutor - Proceso activo, esperando...
+2026-09-28 14:57:55 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 14:57:55 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 14:57:57 - analisis_ocr - Error: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+2026-09-28 14:57:58 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_283_test.pdf
+2026-09-28 14:57:58 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 14:57:58 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 14:57:58 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 14:57:58 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 15:04:00 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 15:04:00 - main - Ejecución única activada (--once)
+2026-09-28 15:04:00 - ejecutor - Proceso activo, esperando...
+2026-09-28 15:04:31 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 15:04:31 - main - Ejecución única activada (--once)
+2026-09-28 15:04:31 - ejecutor - Proceso activo, esperando...
+2026-09-28 15:07:58 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 15:07:58 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 15:08:00 - analisis_ocr - Error: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+2026-09-28 15:08:02 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_283_test.pdf
+2026-09-28 15:08:02 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 15:08:02 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 15:08:02 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 15:08:02 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 15:08:54 - main - Programa detenido por el usuario
+2026-09-28 15:08:54 - main - ========== PROGRAMA DETENIDO ==========
+2026-09-28 15:08:57 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 15:08:57 - main - Horario: 24 horas al día, 7 días a la semana
+2026-09-28 15:08:57 - main - Intervalo: cada 5 minutos
+2026-09-28 15:08:57 - main - Timeout automático: 30 minutos
+2026-09-28 15:09:13 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 15:09:13 - main - Ejecución única activada (--once)
+2026-09-28 15:09:13 - ejecutor - Proceso activo, esperando...
+2026-09-28 15:10:59 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 15:10:59 - main - Ejecución única activada (--once)
+2026-09-28 15:10:59 - ejecutor - Proceso activo, esperando...
+2026-09-28 15:13:57 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 15:13:57 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 15:14:00 - analisis_ocr - Error: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+2026-09-28 15:14:00 - procesar_documentos_pendientes - Error: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+2026-09-28 15:14:00 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 15:14:00 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 15:14:00 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 15:14:00 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 15:17:36 - main - Programa detenido por el usuario
+2026-09-28 15:17:36 - main - ========== PROGRAMA DETENIDO ==========
+2026-09-28 15:54:12 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 15:54:12 - main - Ejecución única activada (--once)
+2026-09-28 15:54:12 - proceso_completo - Iniciando proceso - 2 documentos
+2026-09-28 15:54:12 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 15:54:24 - analisis_ocr - Folio extraído: 97283
+2026-09-28 15:54:24 - enviar_a_destino - Archivos FAC_97283 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 15:54:25 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_283_test.pdf
+2026-09-28 15:54:25 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 15:54:25 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 15:54:34 - analisis_ocr - Folio extraído: 97283
+2026-09-28 15:54:34 - enviar_a_destino - Archivos FAC_97283 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 15:54:36 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_283_test.pdf
+2026-09-28 15:54:36 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 15:54:36 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 15:54:36 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 15:54:36 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 16:01:33 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 16:01:33 - main - Horario: 24 horas al día, 7 días a la semana
+2026-09-28 16:01:33 - main - Intervalo: cada 5 minutos
+2026-09-28 16:01:33 - main - Timeout automático: 30 minutos
+2026-09-28 16:04:16 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 16:04:16 - main - Ejecución única activada (--once)
+2026-09-28 16:04:16 - ejecutor - Proceso activo, esperando...
+2026-09-28 16:06:33 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 16:06:33 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 16:06:33 - analisis_ocr - Error: No module named 'rapidocr_onnxruntime'
+2026-09-28 16:06:33 - procesar_documentos_pendientes - Error: No module named 'rapidocr_onnxruntime'
+2026-09-28 16:06:33 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 16:06:33 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 16:06:33 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 16:06:33 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 16:11:33 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 16:11:33 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 16:11:34 - analisis_ocr - Error: No module named 'rapidocr_onnxruntime'
+2026-09-28 16:11:34 - procesar_documentos_pendientes - Error: No module named 'rapidocr_onnxruntime'
+2026-09-28 16:11:34 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 16:11:34 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 16:11:34 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 16:11:34 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 16:16:12 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 16:16:12 - main - Ejecución única activada (--once)
+2026-09-28 16:16:12 - proceso_completo - Iniciando proceso - 2 documentos
+2026-09-28 16:16:12 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 16:16:13 - analisis_ocr - Folio extraído: 91355
+2026-09-28 16:16:13 - enviar_a_destino - Archivos FAC_91355 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 16:16:15 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_91355.pdf
+2026-09-28 16:16:15 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 16:16:15 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 16:16:15 - analisis_ocr - Folio extraído: 91355
+2026-09-28 16:16:15 - enviar_a_destino - Archivos FAC_91355 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 16:16:17 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_91355.pdf
+2026-09-28 16:16:17 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 16:16:17 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 16:16:17 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 16:16:17 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 16:17:25 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 16:17:25 - main - Ejecución única activada (--once)
+2026-09-28 16:17:25 - ejecutor - Proceso activo, esperando...
+2026-09-28 16:18:52 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 16:18:52 - main - Ejecución única activada (--once)
+2026-09-28 16:18:52 - ejecutor - Proceso activo, esperando...
+2026-09-28 16:26:34 - proceso_completo - Iniciando proceso - 2 documentos
+2026-09-28 16:26:34 - procesar_documentos_pendientes - Total de PDFs: 2
+2026-09-28 16:26:35 - analisis_ocr - Folio extraído: 91355
+2026-09-28 16:26:35 - enviar_a_destino - Archivos FAC_91355 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 16:26:37 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_91355.pdf
+2026-09-28 16:26:47 - analisis_ocr - Folio extraído: 14072
+2026-09-28 16:26:47 - enviar_a_destino - Archivos GD_14072 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 16:26:48 - procesar_documentos_pendientes - Eliminado de carpeta emisora: GD_°_ 14072.pdf
+2026-09-28 16:26:48 - procesar_documentos_pendientes - Completado. Procesados: 2
+2026-09-28 16:26:48 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 16:26:48 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 16:26:48 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 16:41:48 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 16:41:48 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 16:41:49 - analisis_ocr - Folio extraído: 63204
+2026-09-28 16:41:49 - enviar_a_destino - Archivos GD_63204 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 16:41:50 - procesar_documentos_pendientes - Eliminado de carpeta emisora: GD_12537.pdf
+2026-09-28 16:41:50 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 16:41:50 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 16:41:50 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 16:41:50 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 16:48:07 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 16:48:07 - main - Ejecución única activada (--once)
+2026-09-28 16:48:07 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 16:48:07 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 16:48:15 - analisis_ocr - Folio extraído: 97283
+2026-09-28 16:48:15 - enviar_a_destino - Archivos FAC_97283 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 16:48:17 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_77777_test.pdf
+2026-09-28 16:48:17 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 16:48:17 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 16:48:17 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 16:48:17 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 16:51:51 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 16:51:51 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 16:52:03 - analisis_ocr - Folio extraído: SIN_FOLIO_20260928_165203
+2026-09-28 16:52:03 - enviar_a_destino - Archivos FAC_SIN_FOLIO_20260928_165203 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 16:52:04 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_98669.pdf
+2026-09-28 16:52:04 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 16:52:04 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 16:52:04 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 16:52:04 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 16:55:54 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 16:55:54 - main - Ejecución única activada (--once)
+2026-09-28 16:55:54 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 16:55:54 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 16:56:03 - analisis_ocr - Folio extraído: 97283
+2026-09-28 16:56:03 - enviar_a_destino - Archivos FAC_97283 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 16:56:05 - procesar_documentos_pendientes - Eliminado de carpeta pendiente: C:\Users\marrano\Desktop\Desarrollo\convatec_version_2\Convatec_Version_2\doc_pendientes\FAC_12345_test.pdf
+2026-09-28 16:56:05 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 16:56:05 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 16:56:05 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 16:56:05 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 17:02:04 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 17:02:04 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 17:02:17 - analisis_ocr - Folio extraído: SIN_FOLIO_20260928_170217
+2026-09-28 17:02:17 - enviar_a_destino - Archivos FAC_SIN_FOLIO_20260928_170217 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 17:02:19 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_98669.pdf
+2026-09-28 17:02:19 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 17:02:19 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 17:02:19 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 17:02:19 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 17:12:19 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 17:12:19 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 17:12:36 - analisis_ocr - Folio extraído: 97283
+2026-09-28 17:12:36 - enviar_a_destino - Archivos FAC_97283 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 17:12:37 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 17:12:37 - main - Ejecución única activada (--once)
+2026-09-28 17:12:37 - ejecutor - Proceso activo, esperando...
+2026-09-28 17:12:37 - procesar_documentos_pendientes - Eliminado de carpeta emisora: FAC_55555_test.pdf
+2026-09-28 17:12:37 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 17:12:37 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 17:12:37 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 17:12:37 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 17:17:13 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 17:17:13 - main - Ejecución única activada (--once)
+2026-09-28 17:32:03 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 17:32:03 - main - Ejecución única activada (--once)
+2026-09-28 17:32:03 - proceso_completo - Iniciando proceso - 2 documentos
+2026-09-28 17:32:03 - procesar_documentos_pendientes - Total de PDFs: 2
+2026-09-28 17:32:11 - analisis_ocr - Folio extraído: SIN_FOLIO_20260928_173211
+2026-09-28 17:32:11 - enviar_a_destino - Archivos FAC_SIN_FOLIO_20260928_173211 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 17:32:13 - procesar_documentos_pendientes - Eliminado de carpeta pendiente: C:\Users\marrano\Desktop\Convatec\Pendientes\FAC_98669.pdf
+2026-09-28 17:32:13 - analisis_ocr - Folio extraído: 63204
+2026-09-28 17:32:13 - enviar_a_destino - Archivos GD_63204 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 17:32:15 - procesar_documentos_pendientes - Eliminado de carpeta pendiente: C:\Users\marrano\Desktop\Convatec\Pendientes\GD_12537.pdf
+2026-09-28 17:32:15 - procesar_documentos_pendientes - Completado. Procesados: 2
+2026-09-28 17:32:15 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 17:32:15 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 17:32:15 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 17:35:50 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 17:35:50 - main - Ejecución única activada (--once)
+2026-09-28 17:39:57 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 17:39:57 - main - Ejecución única activada (--once)
+2026-09-28 17:39:57 - proceso_completo - Iniciando proceso - 1 documentos
+2026-09-28 17:39:57 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 17:40:06 - analisis_ocr - Folio extraído: 97283
+2026-09-28 17:40:06 - enviar_a_destino - Archivos FAC_97283 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 17:40:08 - procesar_documentos_pendientes - Eliminado de carpeta pendiente: C:\Users\marrano\Desktop\Desarrollo\convatec_version_2\Convatec_Version_2\doc_pendientes\FAC_97283.pdf
+2026-09-28 17:40:08 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 17:40:08 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 17:40:08 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 17:40:08 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-09-28 17:40:52 - main - ========== PROGRAMA INICIADO ==========
+2026-09-28 17:40:52 - main - Ejecución única activada (--once)
+2026-09-28 17:40:52 - proceso_completo - Iniciando proceso - 2 documentos
+2026-09-28 17:40:52 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 17:41:01 - analisis_ocr - Folio extraído: 98669
+2026-09-28 17:41:01 - enviar_a_destino - Archivos FAC_98669 colocados en SubirComidor (C:\Users\marrano\Desktop\Convatec\SubirComidor)
+2026-09-28 17:41:03 - procesar_documentos_pendientes - Eliminado de carpeta pendiente: C:\Users\marrano\Desktop\Convatec\Pendientes\FAC_98669.pdf
+2026-09-28 17:41:03 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 17:41:03 - procesar_documentos_pendientes - Total de PDFs: 1
+2026-09-28 17:41:10 - analisis_ocr - Folio extraído: 97283
+2026-09-28 17:41:10 - enviar_a_destino - Archivos FAC_97283 ya se encuentran en SubirComidor o DocumentosComidor. Omitiendo subida duplicada.
+2026-09-28 17:41:12 - procesar_documentos_pendientes - Eliminado de carpeta pendiente: C:\Users\marrano\Desktop\Desarrollo\convatec_version_2\Convatec_Version_2\doc_pendientes\FAC_97283.pdf
+2026-09-28 17:41:12 - procesar_documentos_pendientes - Completado. Procesados: 1
+2026-09-28 17:41:12 - proceso_completo - Proceso OCR completado exitosamente. Ejecutando Robot Comidor como último paso...
+2026-09-28 17:41:12 - robot_comidor - Lanzando Robot Comidor de forma silenciosa en segundo plano...
+2026-09-28 17:41:12 - robot_comidor - Robot Comidor ejecutándose en segundo plano (sin ventana de consola).
+2026-10-01 09:56:40 - main - ========== PROGRAMA INICIADO ==========
+2026-10-01 09:56:40 - main - Horario: 24 horas al día, 7 días a la semana
+2026-10-01 09:56:40 - main - Intervalo: cada 5 minutos
+2026-10-01 09:56:40 - main - Timeout automático: 30 minutos

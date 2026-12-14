@@ -1,4 +1,5 @@
 import os
+import re
 import sys
 import time
 import json
@@ -168,9 +169,48 @@ def obtener_prefijo_por_tipo(tipo_documento: str) -> str:
     else:
         return "DOC"
 
+def expandir_ruta_sistema(ruta: str) -> str:
+    if not ruta:
+        return ""
+    home_dir = os.environ.get('USERPROFILE') or os.environ.get('HOME') or os.path.expanduser('~')
+
+    def _reemplazar_var(match):
+        nombre = match.group(1)
+        if nombre.upper() in ('USERPROFILE', 'HOME'):
+            return home_dir
+        return os.environ.get(nombre, match.group(0))
+
+    expandida = re.sub(r'%([^%]+)%', _reemplazar_var, ruta)
+    expandida = os.path.expandvars(os.path.expanduser(expandida))
+
+    if os.name != 'nt':
+        if re.match(r'^[a-zA-Z]:[\\/]', expandida):
+            return ""
+        expandida = expandida.replace('\\', '/')
+
+    return os.path.normpath(expandida)
+
+def resolver_directorio_base_convatec() -> str:
+    env_base = os.environ.get("CONVATEC_BASE_DIR")
+    if env_base:
+        return expandir_ruta_sistema(env_base)
+
+    home_dir = os.environ.get('USERPROFILE') or os.environ.get('HOME') or os.path.expanduser('~')
+    candidatos = [os.path.join(home_dir, 'Desktop')]
+    if os.name == 'nt':
+        candidatos.append(os.path.join(home_dir, 'OneDrive', 'Desktop'))
+
+    for desktop_dir in candidatos:
+        if os.path.isdir(desktop_dir) and os.access(desktop_dir, os.W_OK):
+            return os.path.join(desktop_dir, 'Convatec')
+
+    if os.path.isdir(home_dir) and os.access(home_dir, os.W_OK):
+        return os.path.join(home_dir, 'Convatec')
+
+    return os.path.join(os.getcwd(), 'Convatec')
+
 def obtener_rutas_base_convatec() -> dict:
-    home_dir = os.environ.get('USERPROFILE') or os.path.expanduser('~')
-    convatec_dir = os.path.join(home_dir, 'Desktop', 'Convatec')
+    convatec_dir = resolver_directorio_base_convatec()
     return {
         "rutaPendientes": os.path.join(convatec_dir, "Pendientes"),
         "rutaProcesados": os.path.join(convatec_dir, "Procesados"),
@@ -184,28 +224,43 @@ def asegurar_carpetas_convatec(rutas: dict = None) -> None:
     for nombre, r in rutas.items():
         if r:
             try:
-                ruta_exp = os.path.expandvars(r)
-                os.makedirs(ruta_exp, exist_ok=True)
+                ruta_exp = expandir_ruta_sistema(r)
+                if ruta_exp:
+                    os.makedirs(ruta_exp, exist_ok=True)
             except Exception as e:
                 registro_log("asegurar_carpetas", f"Error creando carpeta {r}: {e}")
 
 def cargar_configuracion_rutas():
     base = obtener_rutas_base_convatec()
-    asegurar_carpetas_convatec(base)
     config_file = os.path.join(os.getcwd(), "config_rutas.json")
+    necesita_guardar = not os.path.exists(config_file)
+    res = dict(base)
+
     if os.path.exists(config_file):
         try:
             with open(config_file, 'r', encoding='utf-8') as f:
                 data = json.load(f)
-                res = {}
+                home_actual = (os.environ.get('USERPROFILE') or os.environ.get('HOME') or os.path.expanduser('~')).lower()
                 for k in ["rutaPendientes", "rutaProcesados", "rutaSubirComidor", "rutaDocumentosComidor"]:
                     val = data.get(k)
-                    res[k] = os.path.expandvars(val) if val else base[k]
-                asegurar_carpetas_convatec(res)
-                return res
+                    expandida = expandir_ruta_sistema(val) if val else ""
+                    if not expandida or ('c:\\users\\' in expandida.lower() and not expandida.lower().startswith(home_actual) and not os.path.exists(expandida)):
+                        res[k] = base[k]
+                        necesita_guardar = True
+                    else:
+                        res[k] = expandida
         except Exception as e:
             print(f"Error cargando config_rutas.json: {e}")
-    return base
+            necesita_guardar = True
+
+    asegurar_carpetas_convatec(res)
+    if necesita_guardar:
+        try:
+            with open(config_file, 'w', encoding='utf-8') as f:
+                json.dump(res, f, indent=2, ensure_ascii=False)
+        except Exception as e:
+            print(f"Error guardando config_rutas.json automáticamente: {e}")
+    return res
 
 def obtener_rutas_salida_comidor() -> tuple:
     base = obtener_rutas_base_convatec()
@@ -213,8 +268,8 @@ def obtener_rutas_salida_comidor() -> tuple:
     ruta_subir = config.get("rutaSubirComidor") or base["rutaSubirComidor"]
     ruta_doc = config.get("rutaDocumentosComidor") or base["rutaDocumentosComidor"]
     
-    ruta_subir = os.path.expandvars(ruta_subir)
-    ruta_doc = os.path.expandvars(ruta_doc)
+    ruta_subir = expandir_ruta_sistema(ruta_subir) or base["rutaSubirComidor"]
+    ruta_doc = expandir_ruta_sistema(ruta_doc) or base["rutaDocumentosComidor"]
     
     try:
         os.makedirs(ruta_subir, exist_ok=True)
@@ -550,7 +605,10 @@ def lanzar_robot_comidor():
         java_exe = os.path.join(working_dir, "jre8", "bin", "java.exe")
         jar_file = os.path.join(working_dir, "processwatchandrun-1.0.jar")
 
-        exe = javaw_exe if os.path.exists(javaw_exe) else java_exe
+        if sys.platform == "win32":
+            exe = javaw_exe if os.path.exists(javaw_exe) else (java_exe if os.path.exists(java_exe) else "java")
+        else:
+            exe = "java"
         
         # Sincronizar application.properties con las rutas actuales
         ruta_subir, ruta_doc = obtener_rutas_salida_comidor()
@@ -559,8 +617,9 @@ def lanzar_robot_comidor():
             try:
                 with open(props_file, 'r', encoding='utf-8') as pf:
                     p_text = pf.read()
-                s_fmt = ruta_subir.replace('/', '\\')
-                t_fmt = ruta_doc.replace('/', '\\')
+                sep = '\\' if sys.platform == 'win32' else '/'
+                s_fmt = ruta_subir.replace('/', sep).replace('\\', sep)
+                t_fmt = ruta_doc.replace('/', sep).replace('\\', sep)
                 p_text = re.sub(r'^sourceDir\s*=.*$', f'sourceDir = {s_fmt}', p_text, flags=re.MULTILINE)
                 p_text = re.sub(r'^targetDir\s*=.*$', f'targetDir = {t_fmt}', p_text, flags=re.MULTILINE)
                 with open(props_file, 'w', encoding='utf-8') as pf:
@@ -568,21 +627,22 @@ def lanzar_robot_comidor():
             except Exception as pe:
                 registro_log("robot_comidor", f"Advertencia actualizando application.properties: {pe}")
 
-        if os.path.exists(exe) and os.path.exists(jar_file):
+        can_run = (os.path.exists(exe) if os.path.isabs(exe) else True) and os.path.exists(jar_file)
+        if can_run:
             registro_log("robot_comidor", "Lanzando Robot Comidor de forma silenciosa en segundo plano...")
             cmd = [exe, "-jar", "processwatchandrun-1.0.jar", "Server"]
             
-            # Flags para evitar cualquier consola en Windows
-            CREATE_NO_WINDOW = 0x08000000
-            DETACHED_PROCESS = 0x00000008
+            popen_kwargs = {
+                "cwd": working_dir,
+                "stdout": subprocess.DEVNULL,
+                "stderr": subprocess.DEVNULL
+            }
+            if sys.platform == "win32":
+                CREATE_NO_WINDOW = 0x08000000
+                DETACHED_PROCESS = 0x00000008
+                popen_kwargs["creationflags"] = CREATE_NO_WINDOW | DETACHED_PROCESS
             
-            subprocess.Popen(
-                cmd,
-                cwd=working_dir,
-                creationflags=CREATE_NO_WINDOW | DETACHED_PROCESS,
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.DEVNULL
-            )
+            subprocess.Popen(cmd, **popen_kwargs)
             registro_log("robot_comidor", "Robot Comidor ejecutándose en segundo plano (sin ventana de consola).")
         else:
             bat_path = os.path.join(working_dir, "run-processwatchandrun.bat")
